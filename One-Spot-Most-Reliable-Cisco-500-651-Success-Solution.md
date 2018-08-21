@@ -23,6 +23,6 @@ You can look at the interface, question quality and ease of use of Solution2pass
 
 [1z0-972 Dumps Question Answer](https://www.solution2pass.com/1z0-972-questions.html)
 [1z0-974 Dumps Question Answer](https://www.solution2pass.com/1z0-974-questions.html)
-![1z0-978 Dumps Question Answer](https://www.solution2pass.com/1z0-978-questions.html)
+[1z0-978 Dumps Question Answer](https://www.solution2pass.com/1z0-978-questions.html)
 [1z0-992 Dumps Question Answer](https://www.solution2pass.com/1z0-992-questions.html)
 [CRT-160 Dumps Question Answer](https://www.solution2pass.com/CRT-160-questions.html)
