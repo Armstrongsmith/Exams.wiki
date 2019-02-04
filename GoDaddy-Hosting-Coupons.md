@@ -14,7 +14,7 @@ Organization Introduction: GoDaddy is one of the most seasoned site facilitating
 
 ![Go Dady Coupons](https://vodafonecustomercarenumber.online/wp-content/uploads/2019/01/godaddy-hosting.jpg)
 
-**Windows and Linux facilitating **
+Windows and Linux facilitating
 
 Google AdWords credits 
 
