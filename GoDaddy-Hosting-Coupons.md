@@ -6,7 +6,7 @@ Organization Introduction: GoDaddy is one of the most seasoned site facilitating
 
 **Administrations:** [GoDaddy Coupons](https://www.couponfond.com/store/godaddy-coupons/) gives quality and moderate site facilitating arrangements and administrations including VPS facilitating, committed facilitating, shared facilitating and affiliate facilitating. 
 
-**Client Support Services: **The organization has a committed staff of more than 1,500 experienced client bolster agents that are constantly prepared to help you with any issue. You can contact GoDaddy by means of email, live talk and sans toll number. My own experience expresses that the normal time for protest goals isn't over 24 hours. 
+**Client Support Services:** The organization has a committed staff of more than 1,500 experienced client bolster agents that are constantly prepared to help you with any issue. You can contact GoDaddy by means of email, live talk and sans toll number. My own experience expresses that the normal time for protest goals isn't over 24 hours. 
 
 **Facilitating bundles and plans:** The bundles are very reasonable. The essential arrangement begins at $4.24/month and the Unlimited Package begins at $8.49/month. The VPS and committed plans are costly however the nature of administrations is really unmatched when contrasted with other web facilitating organizations. 
 
