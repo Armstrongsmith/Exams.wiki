@@ -2,7 +2,7 @@ HP can be said as one of the rumored merchants in the data innovation that offer
 
 ![HP2-H78 dumps](https://www.schulich.uwo.ca/medicine/undergraduate/img/academic_resources/ps-student-professionalism-bnr.jpg)
 
-**Complexities in HP2-H80 test: **
+**Complexities in HP2-H80 test:**
 A portion of the complexities of this [HP2-H80 dumps](https://www.solution2pass.com/HP2-H80-questions.html) test are associating the WAN, organizing security, a few system types and directing just as exchanging HP pass. Dominant part of the dumps accessible in the web are incorporated with inquiries in these segments. Thus, competitors can feel good with these dumps while rehearsing. HP-005 test is refreshed each year according to the present interest in the market and comparatively, it is vital for the contender to check whether the examination materials are refreshed as of late before contributing cash. 
 
 **How to choose the investigation materials?**
