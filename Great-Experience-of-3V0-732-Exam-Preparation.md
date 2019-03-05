@@ -10,7 +10,7 @@
 
 Exactinside [3V0-732 dumps](https://www.exactinside.com/3V0-732-exactdumps.html) can guarantee you a finishing score in the test. Be that as it may, on the off chance that you fall flat the 3V0-732 test at the principal endeavor subsequent to utilizing our items, we will orchestrate a Full Refund to you. You simply need to send your 3V0-732 score report and some important structures to us. Subsequent to affirming your data, we will continue for the assurance guarantee to dispense with your stresses. 
 
-[VM Ware](https://s3-ap-southeast-2.amazonaws.com/geg-gug-webapp/images/blog/regular/Five_networking_tips_for_students.png)
+![exams](https://s3-ap-southeast-2.amazonaws.com/geg-gug-webapp/images/blog/regular/Five_networking_tips_for_students.png)
 
 **Brief Updates on 3V0-732** 
 
