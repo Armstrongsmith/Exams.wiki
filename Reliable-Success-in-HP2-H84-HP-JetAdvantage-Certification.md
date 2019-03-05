@@ -28,6 +28,6 @@ Solution2pass offers you cutting-edge adaptations of the HP2-H84 test practice p
 
 **Related Exams:**
 
-[HP2-H78 dumps](https://www.solution2pass.com/HP2-H78-questions.html)
+[HP2-H78 dumps](https://www.solution2pass.com/HP2-H78-questions.html)  ::  
 [HP2-H80 dumps](https://www.solution2pass.com/HP2-H80-questions.html)
 
