@@ -25,7 +25,7 @@ We care for our Cisco Advanced Security Architecture for Account Managers test c
 [700-701 Questions Answers](https://www.exact2pass.com/700-701-pass.html)     
 [700-702 Questions Answers](https://www.exact2pass.com/700-702-pass.html)     
 [700-104 Questions Answers](https://www.exact2pass.com/700-104-pass.html)     
-[700-105 Questions Answer](https://www.exact2pass.com/700-105-pass.html)
+[700-105 Questions Answers](https://www.exact2pass.com/700-105-pass.html)
 
 
 
